@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Artemis III Astronaut Andre Douglas Visits VAB](https://www.nasa.gov/image-detail/afs-8-101-1328/)
-- [Eye of the Sahara](https://www.nasa.gov/image-detail/iss075e0274930/)
-- [Webb Reveals New Details in Supernova Remnant](https://www.nasa.gov/image-detail/cas-a-webb-miri/)
-- [Studying Cancer Cells in Microgravity](https://www.nasa.gov/image-detail/jsc2026e426880/)
-- [NASA&#39;s Curiosity Mars Rover Collects Samples](https://www.nasa.gov/image-detail/pia26804/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> It is amazing what you can accomplish if you do not care who gets the credit.
+> A successful man is one who can lay a firm foundation with the bricks others have thrown at him.
 >
-> <p>Harry S. Truman</p>
+> <p>David Brinkley</p>
