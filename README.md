@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Approach Above Africa](https://www.nasa.gov/image-detail/iss075e0279522/)
-- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/)
-- [Hubble Studies Galaxy Similar to Milky Way](https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/)
-- [Artemis III Astronaut Andre Douglas Visits VAB](https://www.nasa.gov/image-detail/afs-8-101-1328/)
-- [Eye of the Sahara](https://www.nasa.gov/image-detail/iss075e0274930/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> When you view failure as feedback, you get more done. When you view failure as a finality, you get nothing done.
+> Where words fail, music speaks.
 >
-> <p>Jack Butcher</p>
+> <p>Hans Christian Andersen</p>
