@@ -80,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> Where words fail, music speaks.
+> You have the potential for greatness.
 >
-> <p>Hans Christian Andersen</p>
+> <p>Steve Harvey</p>
