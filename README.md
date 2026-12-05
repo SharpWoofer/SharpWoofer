@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-detail/afs-8-101-1331/)
-- [Astronaut Installs IROSA](https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/)
-- [Approach Above Africa](https://www.nasa.gov/image-detail/iss075e0279522/)
-- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/)
-- [Hubble Studies Galaxy Similar to Milky Way](https://www.nasa.gov/image-detail/new-view-of-ngc-4394-raises-the-bar/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> Better to die fighting for freedom than be a prisoner all the days of your life.
+> Life is and will ever remain an equation incapable of solution, but it contains certain known factors.
 >
-> <p>Bob Marley</p>
+> <p>Nikola Tesla</p>
