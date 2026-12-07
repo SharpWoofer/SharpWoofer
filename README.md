@@ -80,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> Perseverance and spirit have done wonders in all ages.
+> We tend to live up to our expectations.
 >
-> <p>George Washington</p>
+> <p>Earl Nightingale</p>
