@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Replica Spacesuit at Embassy of Italy](https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/)
-- [A Colorful View from the International Space Station](https://www.nasa.gov/image-detail/iss075e0292191/)
-- [Webb&#39;s Near-infrared View Highlights Heavyweight Stars](https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/)
-- [NASA&#39;s Roman Space Telescope First Images Revealed](https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/)
-- [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-detail/afs-8-101-1331/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> Never argue with stupid people, they will drag you down to their level and then beat you with experience.
+> Putting off an easy thing makes it hard, and putting off a hard one makes it impossible.
 >
-> <p>Mark Twain</p>
+> <p>George Lorimer</p>
