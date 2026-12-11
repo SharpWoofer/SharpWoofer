@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [NASA&#39;s Roman Space Telescope First Images Revealed](https://www.nasa.gov/image-detail/nasa-reveals-first-roman-space-telescopeimages-at-agu-2026/)
-- [Artemis III Crew Inspects Orion](https://www.nasa.gov/image-detail/afs-8-101-1331/)
-- [Astronaut Installs IROSA](https://www.nasa.gov/image-detail/gmt310_00_18_for-csa_joshua-kutryk_1021_eva101-anil-cam-6/)
-- [Approach Above Africa](https://www.nasa.gov/image-detail/iss075e0279522/)
-- [Hubble Spots Sea of Stars](https://www.nasa.gov/image-detail/55673381894-ff4ac25433-o/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> All that a man achieves and all that he fails to achieve is the direct result of his own thoughts.
+> Never argue with stupid people, they will drag you down to their level and then beat you with experience.
 >
-> <p>James Allen</p>
+> <p>Mark Twain</p>
