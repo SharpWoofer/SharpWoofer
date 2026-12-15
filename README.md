@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Cyclones Spinning in Opposite Directions](https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/)
-- [Close Black Hole Pair Confirmed by Chandra](https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/)
-- [Replica Spacesuit at Embassy of Italy](https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/)
-- [A Colorful View from the International Space Station](https://www.nasa.gov/image-detail/iss075e0292191/)
-- [Webb&#39;s Near-infrared View Highlights Heavyweight Stars](https://www.nasa.gov/image-detail/heavyweight-stars-at-the-heart-of-the-carina-nebula/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> The only reason to be alive is to enjoy it.
+> There is always room in your life for thinking bigger, pushing limits and imagining the impossible.
 >
-> <p>Rita Mae Brown</p>
+> <p>Tony Robbins</p>
