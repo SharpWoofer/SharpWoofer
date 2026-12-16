@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Great Egret at NASA Kennedy](https://www.nasa.gov/image-detail/afs-8-101-1333/)
-- [Cyclones Spinning in Opposite Directions](https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/)
-- [Close Black Hole Pair Confirmed by Chandra](https://www.nasa.gov/image-detail/pair-of-supermassive-black-holes/)
-- [Replica Spacesuit at Embassy of Italy](https://www.nasa.gov/image-detail/nasa-and-italian-space-agency-asi-sign-moon-base-agreement/)
-- [A Colorful View from the International Space Station](https://www.nasa.gov/image-detail/iss075e0292191/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> There is no truth. There is only perception.
+> Life would be tragic if it weren't funny.
 >
-> <p>Gustave Flaubert</p>
+> <p>Stephen Hawking</p>
