@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Space Station Festivities](https://www.nasa.gov/image-detail/iss075e0311075/)
-- [Northern Coalsack Nebula](https://www.nasa.gov/image-detail/northern-coalsack-nebula/)
-- [OSIRIS-APEX Sees Earth from a Distance](https://www.nasa.gov/image-detail/earth-from-distance-ega/)
-- [Great Egret at NASA Kennedy](https://www.nasa.gov/image-detail/afs-8-101-1333/)
-- [Cyclones Spinning in Opposite Directions](https://www.nasa.gov/image-detail/twincyclones-vir-20261210-lrg/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> It's necessary to get the losers out of your life if you want to live your dream.
+> An inch of time is an inch of gold but you can't buy that inch of time with an inch of gold.
 >
-> <p>Les Brown</p>
+> <p>Chinese Proverb</p>
