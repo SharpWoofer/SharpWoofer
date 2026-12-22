@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [SpaceX Super Heavy Booster Heads to Launch Pad](https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/)
-- [Space Station Festivities](https://www.nasa.gov/image-detail/iss075e0311075/)
-- [Northern Coalsack Nebula](https://www.nasa.gov/image-detail/northern-coalsack-nebula/)
-- [OSIRIS-APEX Sees Earth from a Distance](https://www.nasa.gov/image-detail/earth-from-distance-ega/)
-- [Great Egret at NASA Kennedy](https://www.nasa.gov/image-detail/afs-8-101-1333/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> I've always tried to go a step past wherever people expected me to end up.
+> If you truly expect something to be difficult, it will be.
 >
-> <p>Beverly Sills</p>
+> <p>Peter A. Cohen</p>
