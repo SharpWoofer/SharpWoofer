@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
-- [Space Out in the Large Magellanic Cloud](https://www.nasa.gov/image-detail/lmc-bar/)
-- [SpaceX Super Heavy Booster Heads to Launch Pad](https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/)
-- [Space Station Festivities](https://www.nasa.gov/image-detail/iss075e0311075/)
-- [Northern Coalsack Nebula](https://www.nasa.gov/image-detail/northern-coalsack-nebula/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> To be persuasive we must be believable; to be believable we must be credible; to be credible we must be truthful.
+> Mistake is a mistake only if you make it twice.
 >
-> <p>David Brinkley</p>
+> <p>Robin Sharma</p>
