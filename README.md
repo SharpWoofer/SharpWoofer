@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Space Out in the Large Magellanic Cloud](https://www.nasa.gov/image-detail/lmc-bar/)
-- [SpaceX Super Heavy Booster Heads to Launch Pad](https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/)
-- [Space Station Festivities](https://www.nasa.gov/image-detail/iss075e0311075/)
-- [Northern Coalsack Nebula](https://www.nasa.gov/image-detail/northern-coalsack-nebula/)
-- [OSIRIS-APEX Sees Earth from a Distance](https://www.nasa.gov/image-detail/earth-from-distance-ega/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> If you done it, it ain't bragging.
+> To be persuasive we must be believable; to be believable we must be credible; to be credible we must be truthful.
 >
-> <p>Walt Whitman</p>
+> <p>David Brinkley</p>
