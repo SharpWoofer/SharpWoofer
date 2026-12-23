@@ -80,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> If you throw away all thoughts of attainment, you will then come to see the real purpose of your quest.
+> If you done it, it ain't bragging.
 >
-> <p>Seungsahn</p>
+> <p>Walt Whitman</p>
