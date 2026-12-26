@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
-- [Space Out in the Large Magellanic Cloud](https://www.nasa.gov/image-detail/lmc-bar/)
-- [SpaceX Super Heavy Booster Heads to Launch Pad](https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/)
-- [Space Station Festivities](https://www.nasa.gov/image-detail/iss075e0311075/)
-- [Northern Coalsack Nebula](https://www.nasa.gov/image-detail/northern-coalsack-nebula/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> You will succeed because most people are lazy.
+> No matter what happens in life, never lose sight of who you are.
 >
-> <p>Shahir Zag</p>
+> <p>Yanni</p>
