@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Webb Telescope Brings Hidden Stars to Light](https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/)
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
-- [Space Out in the Large Magellanic Cloud](https://www.nasa.gov/image-detail/lmc-bar/)
-- [SpaceX Super Heavy Booster Heads to Launch Pad](https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/)
-- [Space Station Festivities](https://www.nasa.gov/image-detail/iss075e0311075/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> A man should never be ashamed to own that he has been in the wrong, which is but saying, that he is wiser today than yesterday.
+> No one can compete with you on being you. Most of life is a search for who and what needs you the most.
 >
-> <p>Jonathan Swift</p>
+> <p>Naval Ravikant</p>
