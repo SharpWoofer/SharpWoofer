@@ -80,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> The greatest enemy of knowledge is not ignorance, it's the illusion of knowledge.
+> Only those who do nothing at all make no mistakes.
 >
-> <p>Stephen Hawking</p>
+> <p>Unknown</p>
