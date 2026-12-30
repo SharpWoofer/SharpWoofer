@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Dramatic, Colorful Scene in Orion A](https://www.nasa.gov/image-detail/chandra-orion-a/)
-- [Webb Telescope Brings Hidden Stars to Light](https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/)
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
-- [Space Out in the Large Magellanic Cloud](https://www.nasa.gov/image-detail/lmc-bar/)
-- [SpaceX Super Heavy Booster Heads to Launch Pad](https://www.nasa.gov/image-detail/spacex-super-heavy-booster-24-transport-at-kennedy/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> The shoe that fits one person pinches another; there is no recipe for living that suits all cases.
+> The greatest enemy of knowledge is not ignorance, it's the illusion of knowledge.
 >
-> <p>Carl Jung</p>
+> <p>Stephen Hawking</p>
