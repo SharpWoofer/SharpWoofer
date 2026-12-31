@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Snowy Chicago](https://www.nasa.gov/image-detail/iss075e0327335/)
-- [Dramatic, Colorful Scene in Orion A](https://www.nasa.gov/image-detail/chandra-orion-a/)
-- [Webb Telescope Brings Hidden Stars to Light](https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/)
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
-- [Space Out in the Large Magellanic Cloud](https://www.nasa.gov/image-detail/lmc-bar/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> The most important thing in life is to stop saying 'I wish' and start saying 'I will'. Consider nothing impossible, then treat possibilities as probabilities.
+> I was wise enough to never grow up while fooling most people into believing I had.
 >
-> <p>Charles Dickens</p>
+> <p>Margaret Mead</p>
