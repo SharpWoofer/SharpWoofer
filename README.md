@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Artemis III SLS Short Stack Rolls Out](https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/)
-- [Snowy Chicago](https://www.nasa.gov/image-detail/iss075e0327335/)
-- [Dramatic, Colorful Scene in Orion A](https://www.nasa.gov/image-detail/chandra-orion-a/)
-- [Webb Telescope Brings Hidden Stars to Light](https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/)
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> What you are afraid of is never as bad as what you imagine. The fear you let build up in your mind is worse than the situation that actually exists.
+> It is under the greatest adversity that there exists the greatest potential for doing good, both for oneself and others.
 >
-> <p>Spencer Johnson</p>
+> <p>Dalai Lama</p>
