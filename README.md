@@ -13,11 +13,7 @@ Hello!
 <br>
 
 <!-- BLOG-POST-LIST:START -->
-- [Artemis III SLS Short Stack Rolls Out](https://www.nasa.gov/image-detail/artemis-iii-space-launch-system-short-stack-rollout/)
-- [Snowy Chicago](https://www.nasa.gov/image-detail/iss075e0327335/)
-- [Dramatic, Colorful Scene in Orion A](https://www.nasa.gov/image-detail/chandra-orion-a/)
-- [Webb Telescope Brings Hidden Stars to Light](https://www.nasa.gov/image-detail/webb-bringing-hidden-stars-to-light/)
-- [Christmas in Low Earth Orbit](https://www.nasa.gov/image-detail/menon-beginning-to-look-like-christmas/)
+
 <!-- BLOG-POST-LIST:END -->
 
 <br> 
@@ -84,6 +80,6 @@ Hello!
 
 ## 📣 Inspirational quote of the hour
 
-> 20 percent of your activities will account for 80 percent of your results.
+> When you can't make them see the light, make them feel the heat.
 >
-> <p>Brian Tracy</p>
+> <p>Ronald Reagan</p>
